@@ -11,9 +11,12 @@ import Navbar from "./components/navbar/Navbar";
 import Footer from "./components/footer/Footer";
 import Menu from "./components/menu/Menu";
 import Login from "./pages/login/Login";
+// @ts-ignore -- SCSS is loaded by the bundler and has no TypeScript declarations.
 import "./styles/global.scss"
 import User from "./pages/user/User";
 import Product from "./pages/product/Product";
+import Orders from "./pages/orders/Orders";
+import Posts from "./pages/posts/Posts";
 function App() {
 
   const Layout = () => {
@@ -25,7 +28,7 @@ function App() {
             <Menu/>
           </div>
           <div className="contentContainer"><Outlet/></div>
-          
+
         </div>
         <Footer/>
       </div>
@@ -51,12 +54,18 @@ function App() {
         {
           path: "/products/:id",
         element:<Product/>,},
-        
+        {
+          path: "/orders",
+        element:<Orders/>,},
+        {
+          path: "/posts",
+        element:<Posts/>,},
+
       ]
     }, {
       path: "/login",
       element:<Login/>
-      
+
     }
 ]);
   return (

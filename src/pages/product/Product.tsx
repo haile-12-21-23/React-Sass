@@ -1,4 +1,5 @@
 import React from 'react'
+// @ts-ignore - Sass module declarations are not configured in this project.
 import "./product.scss"
 import Single from '../../components/single/Single'
 import { singleProduct } from '../../data'
